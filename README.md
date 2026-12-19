@@ -3,208 +3,218 @@
 
 **Manage Stock. Track Sales. Grow Your Business.**
 
-StockPilot is a web-based Smart Inventory and Supply Chain Management System designed to simplify and streamline inventory and business operations for multi-type businesses, including retail stores, grocery shops, electronics stores, cosmetics shops, clothing stores, and wholesale businesses.
+StockPilot is a web-based inventory and supply chain management system designed to help small and medium-sized businesses efficiently manage products, inventory, suppliers, purchases, sales, and multiple business branches through a centralized platform.
 
-The system provides a centralized platform to manage products, inventory, suppliers, purchases, sales, and multiple business branches. It aims to reduce manual errors, improve stock accuracy, enhance operational efficiency, and support better business decisions through organized inventory tracking and analytical reporting.
+The system aims to simplify business operations, reduce manual record-keeping, improve inventory accuracy, and provide useful insights through a responsive web dashboard.
 
 ---
 
 ## Project Overview
 
-Managing inventory manually can lead to stock miscalculations, misplaced records, delayed updates, and difficulties in monitoring business operations across multiple branches.
+Many small and medium-sized businesses face challenges in managing their inventory, tracking sales, monitoring stock levels, and maintaining supplier records. Manual processes can lead to inaccurate stock information, operational delays, and difficulties in managing multiple branches.
 
-StockPilot aims to address these challenges by providing a centralized and user-friendly web application where business owners and authorized employees can monitor and manage their business activities efficiently.
+StockPilot addresses these challenges by providing a centralized web-based solution that connects essential business operations in one system.
 
-The system is designed to support different types of businesses through a flexible and adaptable inventory management structure.
+## Objectives
+
+- Simplify inventory and stock management.
+- Manage products and categories efficiently.
+- Track purchases, sales, and stock movements.
+- Support multiple business branches.
+- Manage supplier information and purchase records.
+- Provide role-based access for different users.
+- Generate useful inventory and sales reports.
+- Reduce manual errors and improve operational efficiency.
 
 ## Key Features
 
-### 1. Dashboard & Business Management
-- Centralized business dashboard.
-- Business and multiple branch management.
-- Overview of sales, purchases, and inventory activities.
-- Role-based access for different users.
+### 1. User Authentication & Role Management
+- Secure user login and logout.
+- Role-based access control.
+- Different permissions for business owners, managers, and employees.
 
-### 2. Product & Inventory Management
+### 2. Product Management
 - Add, update, and manage products.
-- Organize products by categories and subcategories.
-- Track branch-wise stock availability.
-- Monitor stock movements and inventory updates.
-- Low-stock notifications and alerts.
+- Organize products by categories.
+- Maintain product details, prices, and stock information.
+- Search and filter products.
 
-### 3. Supplier & Purchase Management
+### 3. Inventory Management
+- Monitor available stock.
+- Track stock-in and stock-out activities.
+- Maintain branch-wise inventory.
+- Generate low-stock alerts.
+- Maintain stock movement history.
+
+### 4. Supplier & Purchase Management
 - Manage supplier information.
-- Record purchase orders and transactions.
-- Track purchased products and received stock.
+- Create and track purchase records.
+- Record received products.
 - Maintain purchase history.
 
-### 4. Sales & Invoice Management
+### 5. Sales & Invoice Management
 - Record sales transactions.
-- Generate and manage invoices.
+- Generate invoices.
 - Maintain sales history.
 - Manage product returns.
 
-### 5. Multi-Branch Stock Management
-- Monitor inventory across multiple branches.
-- Transfer stock between branches.
+### 6. Multi-Branch Management
+- Manage multiple business branches.
+- Monitor branch-wise stock.
+- Transfer inventory between branches.
 - Track stock transfer history.
-- Maintain updated branch-wise inventory records.
 
-### 6. Reports & Analytics
-- Generate sales and purchase reports.
-- Analyze inventory status.
-- Monitor low-stock products.
-- View business performance through graphical reports.
+### 7. Reports & Analytics
+- View sales and purchase summaries.
+- Monitor inventory levels.
+- Analyze business performance.
+- Visualize data through interactive charts.
 
 ---
 
 ## Technology Stack
 
-| Technology | Purpose |
+| Component | Technology |
 |---|---|
-| React.js | Frontend Development |
-| Supabase | Backend Services |
-| PostgreSQL | Relational Database |
-| Supabase Auth | User Authentication |
-| Recharts | Data Visualization & Analytics |
-| Figma | UI/UX Design |
-| Git & GitHub | Version Control and Collaboration |
+| Frontend | React.js |
+| Backend | Node.js |
+| Backend Framework | Express.js |
+| Database | MySQL Server |
+| Authentication | JWT & bcrypt |
+| Charts & Analytics | Recharts |
+| UI/UX Design | Figma |
+| Version Control | Git & GitHub |
+| Development Environment | Visual Studio Code |
 
----
+## System Architecture
 
-## System Users
+StockPilot follows a three-tier web application architecture:
 
-StockPilot is designed to support different user roles:
+1. **Presentation Layer:** React.js provides the responsive user interface.
+2. **Application Layer:** Node.js and Express.js handle API requests, authentication, authorization, validation, and business logic.
+3. **Database Layer:** MySQL Server stores and manages business, user, product, inventory, purchase, and sales information.
 
-- **Business Owner / Admin:** Manages business information, branches, users, products, and overall operations.
-- **Manager:** Monitors branch operations, inventory, purchases, and sales.
-- **Employee / Staff:** Performs authorized daily inventory and sales activities.
+The frontend communicates with the backend through REST APIs.
 
-Access to system features will depend on assigned user permissions.
+## User Roles
 
----
+| Role | Responsibilities |
+|---|---|
+| Business Owner | Manage business operations, branches, users, and reports |
+| Branch Manager | Manage branch inventory, purchases, and sales |
+| Inventory Staff | Manage products and stock movements |
+| Sales Staff | Handle sales transactions and invoices |
 
-## Project Objectives
+## Project Structure
 
-- Develop a centralized inventory management solution.
-- Simplify stock and product management.
-- Improve inventory accuracy and transparency.
-- Streamline purchasing and sales operations.
-- Enable efficient multi-branch inventory monitoring.
-- Provide useful reports for business decision-making.
-- Design a scalable and adaptable system for different business types.
+```text
+StockPilot/
+│
+├── client/                 # React.js frontend
+│   ├── public/
+│   └── src/
+│       ├── components/
+│       ├── pages/
+│       ├── assets/
+│       ├── services/
+│       └── App.jsx
+│
+├── server/                 # Node.js + Express backend
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── routes/
+│   ├── services/
+│   └── server.js
+│
+├── database/               # MySQL database scripts
+│   └── schema.sql
+│
+├── docs/                   # Project documentation
+│
+├── .gitignore
+└── README.md
+```
 
----
+*Note: The structure represents the planned organization and may change during development.*
 
-## Project Architecture
-
-StockPilot follows a web-based client-server architecture.
-
-- **Frontend:** React.js provides the user interface and dashboard.
-- **Backend Services:** Supabase handles authentication and backend operations.
-- **Database:** PostgreSQL stores business, product, inventory, sales, and purchase information.
-- **Visualization:** Recharts presents business data through charts and reports.
-
----
-
-## Project Setup
+## Installation & Setup
 
 ### Prerequisites
 
 Make sure the following tools are installed:
 
-- Node.js
-- npm
+- Node.js and npm
+- MySQL Server
+- MySQL Workbench (optional)
 - Git
-- A Supabase account
+- Visual Studio Code
 
-### Installation
-
-**1. Clone the repository**
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/StockPilot.git
-```
-
-**2. Navigate to the project directory**
-
-```bash
 cd StockPilot
 ```
 
-**3. Install dependencies**
+### 2. Backend Setup
 
 ```bash
+cd server
 npm install
 ```
 
-**4. Configure environment variables**
-
-Create a `.env` file in the project root and add the required Supabase configuration:
+Create a `.env` file inside the server directory:
 
 ```env
-VITE_SUPABASE_URL=your_supabase_project_url
-VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+PORT=5000
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=your_mysql_password
+DB_NAME=stockpilot
+JWT_SECRET=your_secret_key
 ```
 
-**5. Start the development server**
+Configure your MySQL database and import the project database schema when it becomes available.
+
+Start the backend:
 
 ```bash
 npm run dev
 ```
 
-*Note: These setup instructions assume a Vite-based React project. Update them if a different project structure is used.*
+### 3. Frontend Setup
 
----
+Open another terminal:
 
-## Academic Information
+```bash
+cd client
+npm install
+npm run dev
+```
 
-**Course:** CSE 3224 – Information System Design & Software Engineering Lab
+Open the local development URL shown in the terminal.
 
-**Department:** Computer Science and Engineering
-
-**Institution:** Ahsanullah University of Science and Technology (AUST)
-
-**Project Group:** Group 4
-
-### Project Team
-
-| Name | Student ID |
-|---|---|
-| Sihab Hasan | 20230204060 |
-| Minhal Riaz | 20230204066 |
-| Emon Roy | 20230204076 |
-
----
+*The setup commands and environment variables will be finalized as the project implementation progresses.*
 
 ## Project Status
 
-**Current Status:** Under Development
+**Status:** In Development
 
-StockPilot is being developed as an academic project. Features and functionalities may be updated as the development process progresses.
+StockPilot is being developed as an academic project for the Information System Design & Software Engineering Lab.
 
----
+Core modules are planned to be implemented incrementally, followed by integration, testing, and deployment.
 
 ## Future Enhancements
 
-- Barcode-based product identification.
-- Product expiry date tracking.
-- Advanced inventory analytics.
-- Demand forecasting and smart restocking suggestions.
-- CSV-based product data import and export.
-- Advanced purchase approval workflows.
+- Barcode-assisted product lookup.
+- Product expiry tracking.
+- CSV-based product import.
+- Configurable purchase approval.
+- Inventory demand forecasting.
+- Advanced business analytics.
 
----
 
-## Contribution
-
-This project is developed collaboratively by the StockPilot project team as part of the CSE 3224 Information System Design & Software Engineering Lab.
-
----
-
-## License
-
-This project is developed for academic purposes. No open-source license has been assigned yet.
 
 ---
 
